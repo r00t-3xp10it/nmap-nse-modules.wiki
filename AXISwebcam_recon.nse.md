@@ -1,8 +1,8 @@
 <br />
 
-VENDOR: [AXIS Network Camera](https://www.axis.com/pt-pt)<br />
-NSE SCRIPT: [AXISwebcam-recon.nse](https://github.com/r00t-3xp10it/nmap-nse-modules/blob/master/AXISwebcam-recon.nse)<br />
-MODULE AUTHOR: **r00t-3xp10it & Cleiton Pinheiro**<br />
+Vendor: [AXIS Network Camera](https://www.axis.com/pt-pt)<br />
+Nse Script: [AXISwebcam-recon.nse](https://github.com/r00t-3xp10it/nmap-nse-modules/blob/master/AXISwebcam-recon.nse)<br />
+Module Author(s): **r00t-3xp10it & Cleiton Pinheiro**<br />
 
 <br />
 
