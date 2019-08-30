@@ -15,4 +15,4 @@ this script tests a List of AXIS default **[/url's]** available in our database 
 <br /> 
 
 ## Module Develop Description
-[AXISwebcam-recon.nse](https://github.com/r00t-3xp10it/nmap-nse-modules/blob/master/AXISwebcam-recon.nse) scans ports: **80:81:82:83:84:85:86:92:8080:8081:8082** and service names: **http:http-proxy**
+[AXISwebcam-recon.nse](https://github.com/r00t-3xp10it/nmap-nse-modules/blob/master/AXISwebcam-recon.nse) scans ports: **80:81:82:83:84:85:86:92:8080:8081:8082** and service names: **http:http-proxy** in **open state**
