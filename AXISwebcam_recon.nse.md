@@ -45,3 +45,20 @@ sudo nmap -sS -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --scri
 sudo nmap -sS -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10.5; en-US; rv:1.9.1b3) Gecko/20090305 Firefox/3.1b3 GTB5,uri=/test/fake.html" 194.150.15.187
 sudo nmap -sS -v -Pn -n -T5 -O -iR 500 -p 92,8080-8082 --open --reason --script=http-headers.nse,AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (Android; Mobile; rv:40.0) Gecko/40.0 Firefox/40.0" -oN webcams_reports.txt
 ```
+
+<br />
+
+## Screenshots
+
+file:///root/work/auth1.png
+
+
+<br />
+
+## Referencies:
+[1] []()
+[1] []()
+[1] []()
+[1] []()
+
+AXISwebcam-recon.nse its a collaborative project between r00t-3xp10it (SSA) and Cleiton Pinheiro (INURLBR)
