@@ -1,6 +1,6 @@
 <br />
 
-## Vulnerable Software Description
+## Vulnerable Software
 An [Axis Network Camera](https://www.axis.com/pt-pt) captures and transmits live images directly over an IP network (e.g. LAN/intranet/Internet), enabling users to remotely view and/or manage the camera from a Web browser on any computer.
 
 <br />
