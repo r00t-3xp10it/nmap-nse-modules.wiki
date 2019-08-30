@@ -3,7 +3,6 @@
 **VENDOR:** [AXIS Network Camera](https://www.axis.com/pt-pt)<br />
 **NSE SCRIPT:** [AXISwebcam-recon.nse](https://github.com/r00t-3xp10it/nmap-nse-modules/blob/master/AXISwebcam-recon.nse)<br />
 **MODULE AUTHOR:** r00t-3xp10it & Cleiton Pinheiro<br />
-**RELEASE DATE:** 31-ago-2019<br />
 
 <br />
 
