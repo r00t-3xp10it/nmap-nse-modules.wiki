@@ -20,10 +20,11 @@ this script tests a List of AXIS default **[/url's]** available in our database 
 <br />
 
 ## Install AXISwebcam-recon.nse
-
-- wget https://raw.githubusercontent.com/r00t-3xp10it/nmap-nse-modules/master/AXISwebcam-recon.nse
-- sudo cp AXISwebcam-recon.nse /usr/share/nmap/scripts/AXISwebcam-recon.nse
-- sudo nmap --script-updatedb
+```
+wget https://raw.githubusercontent.com/r00t-3xp10it/nmap-nse-modules/master/AXISwebcam-recon.nse
+sudo cp AXISwebcam-recon.nse /usr/share/nmap/scripts/AXISwebcam-recon.nse
+sudo nmap --script-updatedb
+```
 
 <br />
 
