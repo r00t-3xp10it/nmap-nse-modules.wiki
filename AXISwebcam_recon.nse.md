@@ -28,7 +28,7 @@ sudo nmap --script-updatedb
 
 <br />
 
-## Run AXISwebcam-recon.nse
+## AXISwebcam-recon.nse Syntax Examples
 ```
 sudo nmap --script-help AXISwebcam-recon.nse
 sudo nmap -sV -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse 216.99.115.136
