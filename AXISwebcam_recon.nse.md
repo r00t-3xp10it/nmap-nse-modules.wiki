@@ -10,7 +10,6 @@ Module Author(s): **r00t-3xp10it & Cleiton Pinheiro**<br />
 <br />
 
 ## nse script description
-Module Author: **r00t-3xp10it & Cleiton Pinheiro**<br />
 NSE script to detect if target [ip]:[port][/url] its an AXIS Network Camera transmiting (live).
 This script also allow is users to send a fake User-Agent in the tcp packet **<agent=User-Agent-String>**
 and also allow is users to input a diferent uri= **[/url]** to be scan, IF none uri= value its inputed, then
