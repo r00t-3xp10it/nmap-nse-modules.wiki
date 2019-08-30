@@ -23,7 +23,7 @@ this script tests a List of AXIS default **[/url's]** available in our database 
 <br /> 
 
 ## Module Develop Description
-[AXISwebcam-recon.nse](https://github.com/r00t-3xp10it/nmap-nse-modules/blob/master/AXISwebcam-recon.nse) scans ports: **'80:81:82:83:84:85:86:92:8080:8081:8082'** and service names: **'http:http-proxy'** in **'open state'**, then it will compare target uri [/url] againts AXISwebcam-recon.nse uri table List  to find a match, if a uri match its found then this module will start scanning for target **'http title'** to find a match and displays the remote Camera url access link.
+[AXISwebcam-recon.nse](https://github.com/r00t-3xp10it/nmap-nse-modules/blob/master/AXISwebcam-recon.nse) scans ports: **'80:81:82:83:84:85:86:92:8080:8081:8082'** and service names: **'http:http-proxy'** in **'open state'**, then it will compare target uri [/url] againts AXISwebcam-recon.nse uri table List  to find a match, if a uri match its found then this module will start scanning for target **'http title'** to find a match and displays the **remote Camera url access link**.
 
 <br />
 
