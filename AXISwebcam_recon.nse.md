@@ -15,4 +15,25 @@ this script tests a List of AXIS default **[/url's]** available in our database 
 <br /> 
 
 ## Module Develop Description
-[AXISwebcam-recon.nse](https://github.com/r00t-3xp10it/nmap-nse-modules/blob/master/AXISwebcam-recon.nse) scans ports: **'80:81:82:83:84:85:86:92:8080:8081:8082'** and service names: **'http:http-proxy'** in **'open state'**, then it will compare target uri [/url] againts AXISwebcam-recon.nse uri table List  to find a match, if a uri match its found then thsi module will start scanning for target http title to find a match 
+[AXISwebcam-recon.nse](https://github.com/r00t-3xp10it/nmap-nse-modules/blob/master/AXISwebcam-recon.nse) scans ports: **'80:81:82:83:84:85:86:92:8080:8081:8082'** and service names: **'http:http-proxy'** in **'open state'**, then it will compare target uri [/url] againts AXISwebcam-recon.nse uri table List  to find a match, if a uri match its found then thsi module will start scanning for target **'http title'** to find a match.
+
+<br />
+
+## Install AXISwebcam-recon.nse
+
+- wget https://raw.githubusercontent.com/r00t-3xp10it/nmap-nse-modules/master/AXISwebcam-recon.nse
+- sudo cp AXISwebcam-recon.nse /usr/share/nmap/scripts/AXISwebcam-recon.nse
+- sudo nmap --script-updatedb
+
+<br />
+
+## Run AXISwebcam-recon.nse
+
+- sudo nmap --script-help AXISwebcam-recon.nse
+- sudo nmap -sV -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse 216.99.115.136
+- sudo nmap -sV -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "uri=/view/viewer_index.shtml" 217.78.137.43
+
+
+nmap -sS -Pn -p 80-86,8080-8082 --script AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (compatible; EvilMonkey)" 80.32.204.149
+nmap -sS -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (compatible),uri=/fd" 194.150.15.187
+nmap -sS -v -Pn -n -T4 -O -iR 500 -p 92,8080-8082 --open --reason --script=banner.nse,AXISwebcam-recon.nse -oN webcams_reports.txt
