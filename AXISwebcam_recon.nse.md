@@ -12,7 +12,7 @@ This script also allow is users to send a fake User-Agent in the tcp packet **<a
 and also allow is users to input a diferent uri= **[/url]** to be scan, IF none uri= value its inputed, then
 this script tests a List of AXIS default **[/url's]** available in our database to brute force the HTML TITLE tag.
 
-'Remark: This nse script will NOT execute againts webcams found that require authentication logins (auth)'
+'Remark: This nse script will NOT execute againts webcams found that require authentication logins'
 
 <br /> 
 
