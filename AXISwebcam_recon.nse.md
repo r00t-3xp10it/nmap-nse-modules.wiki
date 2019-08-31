@@ -79,7 +79,7 @@ sudo nmap -sS -v -Pn -n -T5 -iR 700 -p 8080-8086 --open --script=http-headers.ns
 <br />
 
 ## Video Tutorial(s)
-https://youtu.be/kbl-wdGSFJY
+https://youtu.be/kbl-wdGSFJY<br />
 https://youtu.be/SOuLaJutN44
 
 <br />
