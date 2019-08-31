@@ -43,6 +43,7 @@ sudo nmap -sV -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse 216.99
 sudo nmap -sV -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "uri=/view/viewer_index.shtml" 217.78.137.43
 sudo nmap -sS -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (compatible; EvilMonkey)" 80.32.204.149
 sudo nmap -sS -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10.5; en-US; rv:1.9.1b3) Gecko/20090305 Firefox/3.1b3 GTB5,uri=/test/fake.html" 194.150.15.187
+sudo nmap -sV -Pn -p 80-86,92,8080-8082 --open --script=AXISwebcam-recon.nse --script-args uri=/ 177.185.169.143
 sudo nmap -sV -Pn -p 80-86,92,8080-8082 --open --script=banner.nse,AXISwebcam-recon.nse 216.99.115.136 217.78.137.43 50.93.227.204 194.150.15.187
 sudo nmap -sS -v -Pn -n -T5 -iR 700 -p 92,8080-8082 --open --reason --script=http-headers.nse,AXISwebcam-recon.nse -oN webcam_reports.txt
 ```
@@ -63,6 +64,10 @@ sudo nmap -sS -v -Pn -n -T5 -iR 700 -p 92,8080-8082 --open --reason --script=htt
 ![auth5](https://user-images.githubusercontent.com/23490060/64055050-b20a1f80-cb79-11e9-9cba-720bbdeb3853.png)
 
 ![auth6](https://i.imgur.com/XVvhkLT.png)
+
+**Brute Force HTTP TITTLE UN-SUCCESSFULL**
+![auth7](https://i.imgur.com/TreemCI.png)
+
 
 <br />
 
