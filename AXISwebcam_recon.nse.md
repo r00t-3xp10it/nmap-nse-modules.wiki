@@ -50,12 +50,11 @@ sudo nmap -sS -v -Pn -n -T5 -O -iR 500 -p 92,8080-8082 --open --reason --script=
 
 ## Screenshots
 
-- Auth login found
+**Auth login found**
 ![auth1](https://user-images.githubusercontent.com/23490060/64055327-4d4fc480-cb7b-11e9-9ec3-8b1a50de5e9c.png)
-
 ![auth2](https://user-images.githubusercontent.com/23490060/64054852-8e92a500-cb78-11e9-8abe-38a35ee81138.png)
 
-- Running againts multiple targets (auth target also in host table)
+**Running againts multiple targets (auth target also in host table)**
 ![auth444](https://user-images.githubusercontent.com/23490060/64055380-90aa3300-cb7b-11e9-8b38-9d24d7a4703a.png)
 
 ![auth4](https://user-images.githubusercontent.com/23490060/64054858-93efef80-cb78-11e9-9df3-02dfa79e6563.png)
