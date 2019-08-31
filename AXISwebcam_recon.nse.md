@@ -76,14 +76,11 @@ sudo nmap -sS -v -Pn -n -T5 -iR 700 -p 8080-8086 --open --script=http-headers.ns
 
 ![auth6](https://i.imgur.com/XVvhkLT.png)
 
-**Brute Force HTTP TITLE UN-SUCCESSFULL**
-![auth7](https://i.imgur.com/TreemCI.png)
-
-
 <br />
 
-## Video Tutorial
+## Video Tutorial(s)
 https://youtu.be/kbl-wdGSFJY
+https://youtu.be/SOuLaJutN44
 
 <br />
 
