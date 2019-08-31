@@ -43,7 +43,7 @@ sudo nmap -sV -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse 216.99
 sudo nmap -sV -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "uri=/view/viewer_index.shtml" 217.78.137.43
 sudo nmap -sS -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (compatible; EvilMonkey)" 80.32.204.149
 sudo nmap -sS -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10.5; en-US; rv:1.9.1b3) Gecko/20090305 Firefox/3.1b3 GTB5,uri=/test/fake.html" 194.150.15.187
-sudo nmap -sS -v -Pn -n -T5 -O -iR 500 -p 92,8080-8082 --open --reason --script=http-headers.nse,AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (Android; Mobile; rv:40.0) Gecko/40.0 Firefox/40.0" -D 172.217.17.4 -oN webcams_reports.txt
+sudo nmap -sS -v -Pn -n -T5 -O -iR 500 -p 92,8080-8082 --open --reason --script=http-headers.nse,AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (Android; Mobile; rv:40.0) Gecko/40.0 Firefox/40.0" -D 65.49.82.3 -oN webcam_reports.txt
 ```
 
 <br />
