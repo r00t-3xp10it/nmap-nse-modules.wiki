@@ -66,8 +66,10 @@ sudo nmap -sS -v -Pn -n -T5 -O -iR 500 -p 92,8080-8082 --open --reason --script=
 <br />
 
 ## Referencies:
-[1] [Google yourself to unprotected webcams](http://members.upc.nl/a.horlings/doc-google.html)<br />
-[2] [Nmap nsedoc](https://nmap.org/nsedoc/lib/http.html)<br />
+[1] [Nmap - nsedoc](https://nmap.org/nsedoc/lib/http.html)<br />
+[2] [r00t-3xp10it - nmap-nse-modules](https://github.com/r00t-3xp10it/nmap-nse-modules)<br />
+[3] [r00t-3xp10it - hacking-material-books](https://github.com/r00t-3xp10it/hacking-material-books/tree/master/nmap-NSE)<br />
+[4] [Google yourself to unprotected webcams](http://members.upc.nl/a.horlings/doc-google.html)<br />
 
 <br />
 
