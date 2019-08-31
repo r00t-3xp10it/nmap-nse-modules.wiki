@@ -56,7 +56,7 @@ sudo nmap -sS -v -Pn -n -T5 -O -iR 500 -p 92,8080-8082 --open --reason --script=
 
 **Running againts multiple targets (auth target also in host table)**
 ![auth444](https://user-images.githubusercontent.com/23490060/64055380-90aa3300-cb7b-11e9-8b38-9d24d7a4703a.png)
-**AXISwebcam-recon.nse will NOT execute againts auth hosts, but it will execute againts all the other hosts found**
+**AXISwebcam-recon.nse will NOT execute againts auth hosts, but it will execute againts all the other hosts found like the above screenshots comproves.**
 ![auth4](https://user-images.githubusercontent.com/23490060/64054858-93efef80-cb78-11e9-9df3-02dfa79e6563.png)
 
 ![auth5](https://user-images.githubusercontent.com/23490060/64055050-b20a1f80-cb79-11e9-9cba-720bbdeb3853.png)
