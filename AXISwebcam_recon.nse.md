@@ -43,8 +43,19 @@ sudo nmap -sV -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse 216.99
 sudo nmap -sV -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "uri=/view/viewer_index.shtml" 217.78.137.43
 sudo nmap -sS -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (compatible; EvilMonkey)" 80.32.204.149
 sudo nmap -sS -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --script-args "agent=Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10.5; en-US; rv:1.9.1b3) Gecko/20090305 Firefox/3.1b3 GTB5,uri=/test/fake.html" 194.150.15.187
+```
+**Advanced searchs**
+```
+## TEST Brute Force HTTP TITLE UN-SUCCESSFULL
 sudo nmap -sV -Pn -p 80-86,92,8080-8082 --open --script=AXISwebcam-recon.nse --script-args uri=/ 177.185.169.143
+
+## TEST AGAINTS MULTIPLE TARGETS
 sudo nmap -sV -Pn -p 80-86,92,8080-8082 --open --script=banner.nse,AXISwebcam-recon.nse 216.99.115.136 217.78.137.43 50.93.227.204 194.150.15.187
+
+## WAN SEARCH MODEM LOGINS (just show-off | AXISwebcam-recon.nse does not search this kind of logins by default)
+sudo nmap -sV -Pn -p 80-86,92,8080-8082 --open --script=AXISwebcam-recon.nse --script-args uri=/ 177.185.169.143
+
+## RANDOM WAN SEARCH + SYN ACK + DECOY IP ADDR (IDS Evasion)
 sudo nmap -sS -v -Pn -n -T5 -iR 700 -p 8080-8086 --open --script=http-headers.nse,AXISwebcam-recon.nse -D 65.49.82.3 -oN webcam_reports.txt
 ```
 
