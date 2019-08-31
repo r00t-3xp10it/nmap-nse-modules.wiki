@@ -65,7 +65,7 @@ sudo nmap -sS -v -Pn -n -T5 -iR 700 -p 92,8080-8082 --open --reason --script=htt
 
 ![auth6](https://i.imgur.com/XVvhkLT.png)
 
-**Brute Force HTTP TITTLE UN-SUCCESSFULL**
+**Brute Force HTTP TITLE UN-SUCCESSFULL**
 ![auth7](https://i.imgur.com/TreemCI.png)
 
 
