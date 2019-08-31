@@ -47,7 +47,7 @@ sudo nmap -sS -Pn -p 80-86,8080-8082 --open --script AXISwebcam-recon.nse --scri
 **Advanced searchs**
 ```
 ## TEST Brute Force HTTP TITLE UN-SUCCESSFULL
-sudo nmap -sV -Pn -p 80-86,92,8080-8082 --open --script=AXISwebcam-recon.nse --script-args uri=/ 177.185.169.143
+sudo nmap -sV -Pn -p 80-86,92,8080-8082 --open --script=AXISwebcam-recon.nse --script-args uri=/ 175.184.249.242
 
 ## TEST AGAINTS MULTIPLE TARGETS
 sudo nmap -sV -Pn -p 80-86,92,8080-8082 --open --script=banner.nse,AXISwebcam-recon.nse 216.99.115.136 217.78.137.43 50.93.227.204 194.150.15.187
