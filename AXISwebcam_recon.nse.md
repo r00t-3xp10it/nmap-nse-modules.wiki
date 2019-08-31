@@ -66,9 +66,9 @@ sudo nmap -sS -v -Pn -n -T5 -O -iR 500 -p 92,8080-8082 --open --reason --script=
 <br />
 
 ## Referencies:
-[1] []()
-[1] []()
-[1] []()
-[1] []()
+[1] [Google yourself to unprotected webcams](http://members.upc.nl/a.horlings/doc-google.html)<br />
+[2] [Nmap nsedoc](https://nmap.org/nsedoc/lib/http.html)<br />
 
-AXISwebcam-recon.nse its a collaborative project between r00t-3xp10it (SSA) and Cleiton Pinheiro (INURLBR)
+<br />
+
+**AXISwebcam-recon.nse its a collaborative project between r00t-3xp10it & Cleiton Pinheiro**
